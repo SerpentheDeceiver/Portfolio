@@ -1,0 +1,422 @@
+/* themes.css - UI Reset (Light Mode Only) */
+
+:root {
+    /* -------------------------------------------
+       Base Variables (Light Theme - Minimal/Clean)
+       ------------------------------------------- */
+    --bg: #ffffff;
+    --surface: #f3f4f6;
+    /* Gray 100 */
+    --text: #111827;
+    /* Gray 900 */
+    --text-muted: #6b7280;
+    /* Gray 500 */
+    --accent: #0891b2;
+    /* Cyan 600 - Calm, Professional */
+    --accent-glow: rgba(8, 145, 178, 0.15);
+    --border: #e5e7eb;
+    /* Gray 200 */
+    --card-bg: #ffffff;
+    --nav-bg: rgba(255, 255, 255, 0.95);
+
+    --transition-speed: 0.3s;
+}
+
+/* Dark Theme Removed per user request */
+
+/* -------------------------------------------
+   Global Enforcements
+   ------------------------------------------- */
+
+body {
+    background-color: var(--bg) !important;
+    color: var(--text) !important;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
+    /* Modern Font Stack */
+    transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease;
+}
+
+/* Typography Overrides */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.text-uppercase {
+    color: var(--text) !important;
+    letter-spacing: 0.5px;
+}
+
+.text-muted,
+.lead {
+    color: var(--text-muted) !important;
+}
+
+/* Sections */
+section.page-section {
+    background-color: var(--bg) !important;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+    /* For z-index context */
+    z-index: 1;
+}
+
+section.bg-primary {
+    background-color: var(--bg) !important;
+    /* Override old flat blocks */
+    /* Remove radial dark gradient - Keep consistent light */
+    background: var(--bg) !important;
+}
+
+section.bg-secondary {
+    background-color: var(--surface) !important;
+}
+
+/* Navbar Reset */
+#mainNav {
+    background-color: transparent !important;
+    backdrop-filter: none !important;
+    /* Remove blur for clean transparency */
+    border-bottom: none !important;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    transition: padding 0.3s ease;
+}
+
+#mainNav .navbar-brand {
+    color: #ffffff !important;
+    /* Force White on Dark Hero */
+    font-weight: 700;
+}
+
+#mainNav .nav-link {
+    color: rgba(255, 255, 255, 0.8) !important;
+    /* Light text for dark hero */
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+#mainNav .nav-link:hover,
+#mainNav .nav-link.active {
+    color: var(--accent) !important;
+}
+
+/* 
+   HERO SECTION RESET (Dark, Animated, Flowing)
+   ------------------------------------------ */
+header.masthead {
+    position: relative;
+    background-color: #0B0F19 !important;
+    /* Deep Blue Base */
+    overflow: hidden;
+    z-index: 1;
+    color: #ffffff !important;
+    /* Force White Text */
+    padding-top: calc(6rem + 74px) !important;
+    padding-bottom: 6rem !important;
+}
+
+/* Flowing Gradient Animation */
+header.masthead::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at 50% 50%,
+            rgba(8, 145, 178, 0.15),
+            rgba(11, 15, 25, 0) 60%),
+        radial-gradient(circle at 80% 20%,
+            rgba(6, 182, 212, 0.1),
+            rgba(11, 15, 25, 0) 50%);
+    background-size: 100% 100%;
+    transform: translate3d(0, 0, 0);
+    animation: flowGradient 30s ease-in-out infinite alternate;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Calm Avatar Float */
+.masthead-avatar {
+    opacity: 1 !important;
+    z-index: 2;
+    animation: calmFloat 8s ease-in-out infinite;
+}
+
+@keyframes flowGradient {
+    0% {
+        transform: translate(-20px, -20px) scale(1);
+    }
+
+    100% {
+        transform: translate(20px, 20px) scale(1.1);
+    }
+}
+
+@keyframes calmFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Typography Clean Up */
+.masthead-heading {
+    font-weight: 800 !important;
+    letter-spacing: 1px !important;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    /* Legibility */
+}
+
+.masthead-subheading {
+    color: rgba(255, 255, 255, 0.7) !important;
+    /* Muted white */
+    font-weight: 400 !important;
+    letter-spacing: 0.5px;
+}
+
+/* Hide AI Grid in Hero if present to avoid clash */
+header.masthead .ai-grid {
+    display: none !important;
+}
+
+/* Card Reset */
+.card,
+.portfolio-item {
+    background-color: var(--card-bg) !important;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    /* Softer, not round */
+    box-shadow: none !important;
+    /* Calm default */
+}
+
+/* Buttons */
+.btn-primary,
+.btn-xl {
+    background-color: var(--accent) !important;
+    border-color: var(--accent) !important;
+    color: #ffffff !important;
+    box-shadow: none !important;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.btn-primary:hover,
+.btn-xl:hover {
+    background-color: var(--accent) !important;
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+.btn-outline-light {
+    border-color: var(--border) !important;
+    color: var(--text) !important;
+}
+
+.btn-outline-light:hover {
+    background-color: var(--surface) !important;
+    color: var(--accent) !important;
+    border-color: var(--accent) !important;
+}
+
+/* Inputs */
+.form-control {
+    background-color: var(--surface) !important;
+    border: 1px solid var(--border) !important;
+    color: var(--text) !important;
+    border-radius: 6px;
+}
+
+.form-control:focus {
+    border-color: var(--accent) !important;
+    box-shadow: 0 0 0 2px var(--accent-glow) !important;
+}
+
+/* Dividers */
+.divider-custom-line {
+    background-color: var(--border) !important;
+    width: 60px !important;
+}
+
+.divider-custom-icon {
+    color: var(--accent) !important;
+    font-size: 1rem !important;
+    /* Smaller icon */
+}
+
+/* Footer & Copyright */
+.footer {
+    background-color: var(--surface) !important;
+    border-top: 1px solid var(--border);
+}
+
+.copyright {
+    background-color: var(--bg) !important;
+    color: var(--text-muted) !important;
+    border-top: 1px solid var(--border);
+}
+
+/* -------------------------------------------
+   Social Grid (Clover Design)
+   ------------------------------------------- */
+/* -------------------------------------------
+   Social Grid (Custom Clover Design)
+   ------------------------------------------- */
+/* -------------------------------------------
+   Social Grid (Retro 3D Pop Design)
+   ------------------------------------------- */
+.social-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75em;
+    align-items: center;
+}
+
+.social-row {
+    display: flex;
+    flex-direction: row;
+    gap: 0.75em;
+}
+
+.social-btn {
+    width: 90px;
+    height: 90px;
+    background: white;
+    border-radius: 5px;
+    border: 3px solid #2d2d2d;
+    box-shadow: 6px 6px 0px #2d2d2d;
+    transition: all 0.2s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    outline: none;
+}
+
+.social-btn:hover {
+    transform: translate(-6px, -6px);
+    box-shadow: 12px 12px 0px #2d2d2d;
+}
+
+.social-btn:hover .icon-svg {
+    fill: white;
+}
+
+/* Card Specific Shapes & Padding (User Design) */
+.social-btn.card1 {
+    border-radius: 90px 5px 5px 5px;
+    padding-top: 12px;
+    padding-left: 12px;
+}
+
+.social-btn.card2 {
+    border-radius: 5px 90px 5px 5px;
+    padding-top: 12px;
+    padding-right: 12px;
+}
+
+.social-btn.card3 {
+    border-radius: 5px 5px 5px 90px;
+    padding-bottom: 10px;
+    padding-left: 12px;
+}
+
+.social-btn.card4 {
+    border-radius: 5px 5px 90px 5px;
+    padding-bottom: 12px;
+    padding-right: 12px;
+}
+
+/* Icons Initial Colors */
+.icon-svg {
+    transition: fill 0.2s ease-in-out;
+}
+
+.icon-svg.instagram {
+    fill: #e1306c;
+}
+
+.icon-svg.linkedin {
+    fill: #0077b5;
+}
+
+/* Mapped from Twitter Blue */
+.icon-svg.github {
+    fill: #333;
+}
+
+.icon-svg.mail {
+    fill: #EA4335;
+}
+
+/* Mapped from WhatsApp Green, kept standard Mail Red */
+
+/* Hover Background Colors */
+.social-btn.card1:hover {
+    background-color: #fd1d1d;
+    /* Instagram Red-ish */
+}
+
+.social-btn.card2:hover {
+    background-color: #24a0ed;
+    /* LinkedIn Blue-ish */
+}
+
+.social-btn.card3:hover {
+    background-color: #f7b733;
+    /* GitHub Yellow (User requested) */
+}
+
+.social-btn.card4:hover {
+    background-color: #4cd137;
+    /* Mail Green (User requested) */
+}
+
+
+/* -------------------------------------------
+   AI Background Effect (Calm Grid)
+   ------------------------------------------- */
+.ai-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.4;
+}
+
+.ai-grid {
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background-image:
+        linear-gradient(var(--border) 1px, transparent 1px),
+        linear-gradient(90deg, var(--border) 1px, transparent 1px);
+    background-size: 60px 60px;
+    transform: perspective(500px) rotateX(60deg) translateY(-100px) translateZ(-200px);
+    animation: gridMove 30s linear infinite;
+}
+
+/* [data-theme="dark"] override removed */
+
+@keyframes gridMove {
+    0% {
+        transform: perspective(500px) rotateX(60deg) translateY(0) translateZ(-200px);
+    }
+
+    100% {
+        transform: perspective(500px) rotateX(60deg) translateY(60px) translateZ(-200px);
+    }
+}

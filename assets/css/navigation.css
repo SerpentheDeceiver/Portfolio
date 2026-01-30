@@ -1,0 +1,205 @@
+/**
+ * Modern Navigation Styles
+ * Glassmorphism with smooth transitions
+ */
+
+/* ============================================
+   NAVIGATION CONTAINER
+   ============================================ */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: var(--z-fixed);
+    padding: var(--space-4) 0;
+    transition: all var(--duration-normal) var(--ease-out);
+}
+
+.navbar-scrolled {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    padding: var(--space-3) 0;
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 var(--space-4);
+}
+
+/* ============================================
+   LOGO/BRAND
+   ============================================ */
+
+.navbar-brand {
+    font-size: var(--text-xl);
+    font-weight: var(--font-bold);
+    color: var(--color-white);
+    text-decoration: none;
+    transition: color var(--duration-normal) var(--ease-out);
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.navbar-scrolled .navbar-brand {
+    color: var(--color-text-primary);
+}
+
+.navbar-brand:hover {
+    color: var(--color-accent-blue);
+}
+
+.navbar-logo {
+    width: 32px;
+    height: 32px;
+}
+
+/* ============================================
+   NAVIGATION MENU
+   ============================================ */
+
+.navbar-menu {
+    display: flex;
+    align-items: center;
+    gap: var(--space-6);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-link {
+    position: relative;
+    font-size: var(--text-base);
+    font-weight: var(--font-medium);
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    padding: var(--space-2) 0;
+    transition: color var(--duration-normal) var(--ease-out);
+}
+
+.navbar-scrolled .navbar-link {
+    color: var(--color-text-secondary);
+}
+
+.navbar-link:hover {
+    color: var(--color-accent-blue);
+}
+
+/* Active Link Indicator */
+.navbar-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--gradient-blue);
+    transition: width var(--duration-normal) var(--ease-out);
+}
+
+.navbar-link:hover::after,
+.navbar-link.active::after {
+    width: 100%;
+}
+
+/* ============================================
+   MOBILE MENU TOGGLE
+   ============================================ */
+
+.navbar-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: var(--space-2);
+    z-index: var(--z-fixed);
+}
+
+.navbar-toggle-line {
+    width: 25px;
+    height: 2px;
+    background: var(--color-white);
+    transition: all var(--duration-normal) var(--ease-out);
+}
+
+.navbar-scrolled .navbar-toggle-line {
+    background: var(--color-text-primary);
+}
+
+/* Toggle Animation */
+.navbar-toggle.active .navbar-toggle-line:nth-child(1) {
+    transform: rotate(45deg) translateY(7px);
+}
+
+.navbar-toggle.active .navbar-toggle-line:nth-child(2) {
+    opacity: 0;
+}
+
+.navbar-toggle.active .navbar-toggle-line:nth-child(3) {
+    transform: rotate(-45deg) translateY(-7px);
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    .navbar-toggle {
+        display: flex;
+    }
+
+    .navbar-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 280px;
+        height: 100vh;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(20px);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: var(--space-20) var(--space-6);
+        gap: var(--space-4);
+        box-shadow: -5px 0 20px rgba(0, 0, 0, 0.1);
+        transition: right var(--duration-slow) var(--ease-out);
+    }
+
+    .navbar-menu.active {
+        right: 0;
+    }
+
+    .navbar-link {
+        color: var(--color-text-primary);
+        font-size: var(--text-lg);
+        width: 100%;
+    }
+
+    .navbar-link::after {
+        height: 3px;
+    }
+}
+
+/* ============================================
+   SCROLL PROGRESS INDICATOR
+   ============================================ */
+
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: var(--gradient-blue);
+    z-index: calc(var(--z-fixed) + 1);
+    transition: width 0.1s ease-out;
+}

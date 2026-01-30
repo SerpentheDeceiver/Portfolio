@@ -2,744 +2,646 @@
 <html lang="en">
 
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-    <title>Ganesh</title>
-    <!-- Favicon-->
-    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico" />
-    <!-- Font Awesome icons-->
-    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-    <!-- Google fonts-->
-    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
-    <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet"
-        type="text/css" />
-    <!-- Core theme CSS (includes Bootstrap)-->
-    <link href="assets/css/styles.css" rel="stylesheet" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Ganesh Arumugam - AI/ML Developer, Backend Engineer, and Systems Enthusiast. Building intelligent systems with modern technology.">
+    <meta name="author" content="Ganesh Arumugam">
+    <meta name="keywords" content="AI, Machine Learning, Python, Backend Development, Systems Engineering">
+
+    <title>Ganesh Arumugam | AI/ML Developer & Systems Engineer</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/your-kit-id.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/design_system.css">
+    <link rel="stylesheet" href="assets/css/anti_gravity.css">
+    <link rel="stylesheet" href="assets/css/navigation.css">
+    <link rel="stylesheet" href="assets/css/hero.css">
+    <link rel="stylesheet" href="assets/css/skills.css">
+    <link rel="stylesheet" href="assets/css/projects.css">
+    <link rel="stylesheet" href="assets/css/about.css">
+    <link rel="stylesheet" href="assets/css/contact.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
 </head>
 
-<body id="page-top">
-    <!-- Navigation-->
-    <nav class="navbar navbar-expand-lg bg-secondary text-uppercase fixed-top" id="mainNav">
-        <div class="container">
-            <a class="navbar-brand" href="#page-top">
-                <!-- Updated home icon if needed, preserved SVG -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-house"
-                    viewBox="0 0 16 16">
-                    <path
-                        d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5z" />
-                </svg>
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#home" class="navbar-brand">
+                <span>GANESH</span>
             </a>
-            <button class="navbar-toggler text-uppercase font-weight-bold bg-primary text-white rounded" type="button"
-                data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive"
-                aria-expanded="false" aria-label="Toggle navigation">
-                Menu
-                <i class="fas fa-bars"></i>
+
+            <ul class="navbar-menu" id="navbarMenu">
+                <li><a href="#home" class="navbar-link active">Home</a></li>
+                <li><a href="#skills" class="navbar-link">Skills</a></li>
+                <li><a href="#projects" class="navbar-link">Projects</a></li>
+                <li><a href="#about" class="navbar-link">About</a></li>
+                <li><a href="#contact" class="navbar-link">Contact</a></li>
+            </ul>
+
+            <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle navigation">
+                <span class="navbar-toggle-line"></span>
+                <span class="navbar-toggle-line"></span>
+                <span class="navbar-toggle-line"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
-                            href="#portfolio">Projects</a></li>
-                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
-                            href="#about">About</a></li>
-                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
-                            href="#contact">Contact</a></li>
-                </ul>
-            </div>
         </div>
     </nav>
-    <main>
-        <!-- Masthead-->
-        <header class="masthead bg-primary text-white text-center">
-            <div class="container d-flex align-items-center flex-column">
-                <!-- Masthead Avatar Image-->
-                <img class="masthead-avatar mb-5" src="assets/images/avatar.png" alt="..." />
-                <!-- Masthead Heading-->
-                <h1 class="masthead-heading text-uppercase mb-0">GANESH ARUMUGAM</h1>
-                <!-- Icon Divider-->
-                <div class="divider-custom divider-light">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                    <div class="divider-custom-line"></div>
-                </div>
-                <!-- Masthead Subheading-->
-                <p class="masthead-subheading font-weight-light mb-0">AI/ML Developer | Data Science & Visualization |
-                    Python Programmer</p>
-            </div>
-        </header>
-        <!-- Portfolio Section-->
-        <section class="page-section portfolio" id="portfolio">
-            <div class="container">
-                <!-- Portfolio Section Heading-->
-                <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Projects</h2>
-                <!-- Icon Divider-->
-                <div class="divider-custom">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                    <div class="divider-custom-line"></div>
-                </div>
-                <!-- Portfolio Grid Items-->
-                <div class="row justify-content-center">
-                    <!-- Portfolio Item 1-->
-                    <div class="col-md-6 col-lg-4 mb-5">
-                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal1">
-                            <div
-                                class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
-                                <div class="portfolio-item-caption-content text-center text-white"><i
-                                        class="fas fa-plus fa-3x"></i></div>
-                            </div>
-                            <img class="img-fluid" src="assets/images/portfolio/COMMUNISM.png" alt="..." />
-                        </div>
-                    </div>
-                    <!-- Portfolio Item 2-->
-                    <div class="col-md-6 col-lg-4 mb-5">
-                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal2">
-                            <div
-                                class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
-                                <div class="portfolio-item-caption-content text-center text-white"><i
-                                        class="fas fa-plus fa-3x"></i></div>
-                            </div>
-                            <img class="img-fluid" src="assets/images/portfolio/CAFECTRL.png" alt="..." />
-                        </div>
-                    </div>
-                    <!-- Portfolio Item 3-->
-                    <div class="col-md-6 col-lg-4 mb-5">
-                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal3">
-                            <div
-                                class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
-                                <div class="portfolio-item-caption-content text-center text-white"><i
-                                        class="fas fa-plus fa-3x"></i></div>
-                            </div>
-                            <img class="img-fluid" src="assets/images/portfolio/PORTFOLIO.png" alt="..." />
-                        </div>
-                    </div>
-                    <!-- Portfolio Item 4-->
-                    <div class="col-md-6 col-lg-4 mb-5 mb-lg-0">
-                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal4">
-                            <div
-                                class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
-                                <div class="portfolio-item-caption-content text-center text-white"><i
-                                        class="fas fa-plus fa-3x"></i></div>
-                            </div>
-                            <img class="img-fluid" src="assets/images/portfolio/MAILSWIFT.png" alt="..." />
-                        </div>
-                    </div>
-                    <!-- Portfolio Item 5-->
-                    <div class="col-md-6 col-lg-4 mb-5 mb-md-0">
-                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal5">
-                            <div
-                                class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
-                                <div class="portfolio-item-caption-content text-center text-white"><i
-                                        class="fas fa-plus fa-3x"></i></div>
-                            </div>
-                            <img class="img-fluid" src="assets/images/portfolio/VOLTMART.png" alt="..." />
-                        </div>
-                    </div>
-                    <!-- Portfolio Item 6-->
-                    <div class="col-md-6 col-lg-4">
-                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal6">
-                            <div
-                                class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
-                                <div class="portfolio-item-caption-content text-center text-white"><i
-                                        class="fas fa-plus fa-3x"></i></div>
-                            </div>
-                            <img class="img-fluid" src="assets/images/portfolio/PLATEVISION.png" alt="..." />
-                        </div>
-                    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <canvas class="hero-canvas" id="neural-bg"></canvas>
+
+        <!-- Floating Decorative Elements -->
+        <div class="hero-decoration hero-decoration-1"></div>
+        <div class="hero-decoration hero-decoration-2"></div>
+        <div class="hero-decoration hero-decoration-3"></div>
+
+        <!-- Hero Grid -->
+        <div class="hero-container">
+
+            <!-- Content (Centered) -->
+            <div class="hero-content">
+                <span class="status-pill">
+                    ● Available for opportunities
+                </span>
+
+                <h1>
+                    Hi, I'm <span>Ganesh Arumugam</span>
+                </h1>
+
+                <h2>
+                    AI/ML Developer | Backend Engineer | Systems Enthusiast
+                </h2>
+
+                <p>
+                    Building intelligent systems with modern technology
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="btn primary">View My Work →</a>
+                    <a href="#contact" class="btn secondary">Get In Touch</a>
                 </div>
             </div>
-        </section>
-        <!-- About Section-->
-        <section class="page-section bg-primary text-white mb-0" id="about">
-            <div class="container">
-                <!-- About Section Heading-->
-                <h2 class="page-section-heading text-center text-uppercase text-white">About</h2>
-                <!-- Icon Divider-->
-                <div class="divider-custom divider-light">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                    <div class="divider-custom-line"></div>
+
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section section" id="skills">
+        <div class="container">
+            <div class="skills-header">
+                <h2 class="skills-title scroll-hidden">Technical Expertise</h2>
+                <p class="skills-subtitle scroll-hidden">
+                    Specialized in AI/ML, backend systems, and modern software engineering
+                </p>
+            </div>
+
+            <!-- AI/ML Category -->
+            <div class="skills-category">
+                <div class="category-header scroll-hidden">
+                    <div class="category-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="category-title">AI & Machine Learning</h3>
                 </div>
-                <!-- About Section Content-->
-                <div class="row">
-                    <div class="col-lg-10 mx-auto">
-                        <p class="lead">
-                            Hey 👋, I’m Ganesh - A Python developer with a strong interest in AI, Machine Learning, and
-                            web
-                            development. I build dynamic Flask web apps and create data-driven machine learning models
-                            to
-                            solve real-world problems.
-                        </p>
-                        <p class="lead">
-                            👉 I have hands-on experience with:
-                        <ul class="lead about-list">
-                            <li>🐍 Python scripts, automation, and backend development</li>
-                            <li>🌐 Web development using HTML, CSS, and Flask</li>
-                            <li>🗄️ Databases: SQLite, MySQL, SQLAlchemy (DB integration with Python)</li>
-                            <li>📊 Data analysis and visualisation with Pandas, NumPy, and Matplotlib</li>
-                            <li>🤖 Building predictive ML models with scikit-learn</li>
-                        </ul>
-                        </p>
-                        <p class="lead">
-                            🚀 Currently, I’m focused on deepening my AI/ML skills to build intelligent systems that
-                            create
-                            real impact. Outside coding, I explore AI advancements and work on projects to keep growing
-                            and
-                            stay ahead.
-                        </p>
+
+                <div class="skills-grid">
+                    <div class="skill-card scroll-hidden" style="--skill-level: 85%">
+                        <div class="skill-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h4 class="skill-name">Machine Learning</h4>
+                        <p class="skill-description">Building predictive models and intelligent systems</p>
+                        <div class="skill-level">
+                            <span class="skill-level-label">Proficiency</span>
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill"></div>
+                            </div>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Scikit-learn</span>
+                            <span class="skill-tag">TensorFlow</span>
+                            <span class="skill-tag">PyTorch</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card scroll-hidden" style="--skill-level: 80%">
+                        <div class="skill-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4 class="skill-name">Data Science</h4>
+                        <p class="skill-description">Data analysis, visualization, and insights</p>
+                        <div class="skill-level">
+                            <span class="skill-level-label">Proficiency</span>
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill"></div>
+                            </div>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Pandas</span>
+                            <span class="skill-tag">NumPy</span>
+                            <span class="skill-tag">Matplotlib</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card scroll-hidden" style="--skill-level: 75%">
+                        <div class="skill-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h4 class="skill-name">Computer Vision</h4>
+                        <p class="skill-description">Image processing and visual recognition systems</p>
+                        <div class="skill-level">
+                            <span class="skill-level-label">Proficiency</span>
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill"></div>
+                            </div>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">OpenCV</span>
+                            <span class="skill-tag">YOLO</span>
+                            <span class="skill-tag">CNN</span>
+                        </div>
                     </div>
                 </div>
-                <!-- About Section Button-->
-                <div class="text-center mt-4">
-                    <a class="btn btn-xl btn-outline-light"
-                        href="https://drive.google.com/file/d/1j8ZugAEO20aC7aPKE_iFPqVz7QtjrsCm/view?usp=sharing"
-                        target="_blank">
-                        <i class="fas fa-download me-2"></i>
-                        View Resume
+            </div>
+
+            <!-- Backend & Systems Category -->
+            <div class="skills-category">
+                <div class="category-header scroll-hidden">
+                    <div class="category-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3 class="category-title">Backend & Systems</h3>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card scroll-hidden" style="--skill-level: 90%">
+                        <div class="skill-icon">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <h4 class="skill-name">Python Development</h4>
+                        <p class="skill-description">Backend systems, automation, and scripting</p>
+                        <div class="skill-level">
+                            <span class="skill-level-label">Proficiency</span>
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill"></div>
+                            </div>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Flask</span>
+                            <span class="skill-tag">FastAPI</span>
+                            <span class="skill-tag">Django</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card scroll-hidden" style="--skill-level: 80%">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4 class="skill-name">Database Management</h4>
+                        <p class="skill-description">SQL and NoSQL database design and optimization</p>
+                        <div class="skill-level">
+                            <span class="skill-level-label">Proficiency</span>
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill"></div>
+                            </div>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">Redis</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card scroll-hidden" style="--skill-level: 75%">
+                        <div class="skill-icon">
+                            <i class="fab fa-git-alt"></i>
+                        </div>
+                        <h4 class="skill-name">DevOps & Tools</h4>
+                        <p class="skill-description">Version control, CI/CD, and deployment</p>
+                        <div class="skill-level">
+                            <span class="skill-level-label">Proficiency</span>
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill"></div>
+                            </div>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">Linux</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section section" id="projects">
+        <div class="container">
+            <div class="projects-header">
+                <h2 class="projects-title scroll-hidden">Featured Projects</h2>
+                <p class="projects-subtitle scroll-hidden">
+                    A showcase of my recent work in AI, web development, and systems engineering
+                </p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 - SAIGE (Featured) -->
+                <div class="project-card scroll-hidden">
+                    <div class="project-image-container">
+                        <img src="assets/images/portfolio/COMMUNISM.png" alt="SAIGE Chatbot" class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-overlay-cta">
+                                View Project <i class="fas fa-arrow-right"></i>
+                            </span>
+                        </div>
+                        <span class="project-status live">Live</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">SAIGE - AI Chatbot</h3>
+                        <p class="project-description">
+                            Production-ready RAG chatbot with llama.cpp integration, semantic search, and institutional
+                            knowledge base.
+                        </p>
+                        <div class="project-tech-stack">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">FastAPI</span>
+                            <span class="tech-badge">RAG</span>
+                            <span class="tech-badge">LLM</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/SerpentheDeceiver" target="_blank"
+                                class="project-link project-link-primary">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 - CaffeeCtrl -->
+                <div class="project-card scroll-hidden">
+                    <div class="project-image-container">
+                        <img src="assets/images/portfolio/CAFECTRL.png" alt="CaffeeCtrl" class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-overlay-cta">
+                                View Project <i class="fas fa-arrow-right"></i>
+                            </span>
+                        </div>
+                        <span class="project-status live">Live</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">CaffeeCtrl</h3>
+                        <p class="project-description">
+                            Café listing and management application built with Flask and modern web technologies.
+                        </p>
+                        <div class="project-tech-stack">
+                            <span class="tech-badge">Flask</span>
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">SQLite</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/SerpentheDeceiver/CaffeeCtrl" target="_blank"
+                                class="project-link project-link-primary">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 - MailSwift -->
+                <div class="project-card scroll-hidden">
+                    <div class="project-image-container">
+                        <img src="assets/images/portfolio/MAILSWIFT.png" alt="MailSwift" class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-overlay-cta">
+                                View Project <i class="fas fa-arrow-right"></i>
+                            </span>
+                        </div>
+                        <span class="project-status live">Live</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">MailSwift</h3>
+                        <p class="project-description">
+                            Automated email management and sending system with template support and scheduling.
+                        </p>
+                        <div class="project-tech-stack">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">SMTP</span>
+                            <span class="tech-badge">Automation</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/SerpentheDeceiver/MailSwift" target="_blank"
+                                class="project-link project-link-primary">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 - VoltMart -->
+                <div class="project-card scroll-hidden">
+                    <div class="project-image-container">
+                        <img src="assets/images/portfolio/VOLTMART.png" alt="VoltMart" class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-overlay-cta">
+                                View Project <i class="fas fa-arrow-right"></i>
+                            </span>
+                        </div>
+                        <span class="project-status live">Live</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">VoltMart</h3>
+                        <p class="project-description">
+                            E-commerce database management system with comprehensive CRUD operations and analytics.
+                        </p>
+                        <div class="project-tech-stack">
+                            <span class="tech-badge">SQL</span>
+                            <span class="tech-badge">DBMS</span>
+                            <span class="tech-badge">Analytics</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://drive.google.com/file/d/10lwrEWpVX251tvqVrw6JnQnhJT6-PIPV/view?usp=sharing"
+                                target="_blank" class="project-link project-link-primary">
+                                <i class="fas fa-file-pdf"></i> View Docs
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 - PlateVision -->
+                <div class="project-card scroll-hidden">
+                    <div class="project-image-container">
+                        <img src="assets/images/portfolio/PLATEVISION.png" alt="PlateVision" class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-overlay-cta">
+                                View Project <i class="fas fa-arrow-right"></i>
+                            </span>
+                        </div>
+                        <span class="project-status wip">In Progress</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">PlateVision</h3>
+                        <p class="project-description">
+                            Computer vision system for license plate recognition using deep learning and OpenCV.
+                        </p>
+                        <div class="project-tech-stack">
+                            <span class="tech-badge">OpenCV</span>
+                            <span class="tech-badge">YOLO</span>
+                            <span class="tech-badge">Python</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fas fa-code"></i> Coming Soon
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 - Portfolio -->
+                <div class="project-card scroll-hidden">
+                    <div class="project-image-container">
+                        <img src="assets/images/portfolio/PORTFOLIO.png" alt="Portfolio Website" class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-overlay-cta">
+                                View Project <i class="fas fa-arrow-right"></i>
+                            </span>
+                        </div>
+                        <span class="project-status live">Live</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Portfolio Website</h3>
+                        <p class="project-description">
+                            Modern, AI-inspired portfolio with neural network animations and responsive design.
+                        </p>
+                        <div class="project-tech-stack">
+                            <span class="tech-badge">HTML5</span>
+                            <span class="tech-badge">CSS3</span>
+                            <span class="tech-badge">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/SerpentheDeceiver/Portfolio" target="_blank"
+                                class="project-link project-link-primary">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section section" id="about">
+        <canvas class="about-canvas" id="coding-bg"></canvas>
+
+        <div class="container-narrow">
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+
+                    <h2 class="about-title">About Me</h2>
+
+                    <div class="about-text">
+                        <p class="about-intro">
+                            Hey, I'm <strong>Ganesh</strong>. A Python developer focused on building intelligent
+                            systems.
+                        </p>
+
+                        <p class="about-description">
+                            I combine modern web frameworks with data-driven machine learning models to solve real-world
+                            problems.
+                            Currently deepening my expertise in AI/ML architectures and backend systems engineering.
+                        </p>
+                    </div>
+
+                    <a href="https://drive.google.com/file/d/1j8ZugAEO20aC7aPKE_iFPqVz7QtjrsCm/view?usp=sharing"
+                        target="_blank" class="btn btn-primary btn-resume">
+                        <i class="fas fa-download"></i>
+                        <span>Download Resume</span>
                     </a>
                 </div>
             </div>
-        </section>
-        <!-- Contact Section-->
-        <section class="page-section" id="contact">
-            <div class="container">
-                <!-- Contact Section Heading-->
-                <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Contact Me</h2>
-                <!-- Icon Divider-->
-                <div class="divider-custom">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                    <div class="divider-custom-line"></div>
-                </div>
-                <!-- Contact Section Form-->
-                <div class="row justify-content-center">
+        </div>
+    </section>
 
-                    <div class="col-lg-6 mb-4">
-                        <div class="contact-details mt-5">
-                            <h3>Reach Out</h3>
-                            <p><i class="fa-solid fa-envelope fa-lg"></i><a href="mailto:ganesharumugam713@gmail.com"
-                                    target="_blank"> ganesharumugam713@gmail.com</a></p>
-                            <p><i class="fa-solid fa-phone-volume fa-lg"></i><a href="tel:+919025169190"
-                                    target="_blank">
-                                    +91 9025169190</a></p>
-                            <p><i class="fa-solid fa-location-dot fa-lg"></i> Mettupalayam, Puducherry, India</p>
+    <!-- Contact Section -->
+    <section class="contact-section section" id="contact">
+        <div class="container">
+            <div class="skills-header">
+                <h2 class="skills-title scroll-hidden">Get In Touch</h2>
+                <p class="skills-subtitle scroll-hidden">
+                    Let's collaborate on your next project
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Social Contact Cards -->
+                <div class="contact-cards">
+                    <div class="contact-card scroll-hidden">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
                         </div>
+                        <h4 class="contact-card-title">Email</h4>
+                        <a href="mailto:ganesharumugam713@gmail.com" class="contact-link">
+                            ganesharumugam713@gmail.com
+                        </a>
                     </div>
 
-
-                    <div class="col-lg-6 mb-4">
-                        <form id="contactForm" action="https://formspree.io/f/movlvrjl" method="POST"
-                            onsubmit="resetForm()">
-
-                            <!-- Name input -->
-                            <div class="form-floating mb-3">
-                                <input class="form-control" id="name" type="text" name="name"
-                                    placeholder="Enter your name..." required />
-                                <label for="name">Full name</label>
-                            </div>
-
-                            <!-- Email address input-->
-                            <div class="form-floating mb-3">
-                                <input class="form-control" id="email" type="email" name="email"
-                                    placeholder="name@example.com" required />
-                                <label for="email">Email address</label>
-                            </div>
-
-                            <!-- Phone number input-->
-                            <div class="form-floating mb-3">
-                                <input class="form-control" id="phone" name="phone" type="tel"
-                                    placeholder="(+91) 12345-67890" required />
-                                <label for="phone">Phone number</label>
-                            </div>
-
-                            <!-- Message input-->
-                            <div class="form-floating mb-3">
-                                <textarea class="form-control" name="message" id="message" type="text"
-                                    placeholder="Enter your message here..." style="height: 10rem" required></textarea>
-                                <label for="message">Message</label>
-                            </div>
-
-                            <!-- Redirect Here -->
-                            <input type="hidden" name="_redirect" value="#contact" />
-
-                            <!-- Submit button -->
-                            <button type="submit">Send</button>
-
-                        </form>
+                    <div class="contact-card scroll-hidden">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h4 class="contact-card-title">Phone</h4>
+                        <a href="tel:+919025169190" class="contact-link">
+                            +91 9025169190
+                        </a>
                     </div>
 
+                    <div class="contact-card scroll-hidden">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4 class="contact-card-title">Location</h4>
+                        <p class="contact-text">
+                            Puducherry, India
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container scroll-hidden">
+                    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Your Name</label>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Your Email</label>
+                            <input type="email" id="email" name="email" class="form-input"
+                                placeholder="john@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" name="message" class="form-textarea" rows="5"
+                                placeholder="Your message here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="contact-send-btn">
+                            <div class="svg-wrapper-1">
+                                <div class="svg-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+                                        <path fill="none" d="M0 0h24v24H0z"></path>
+                                        <path fill="currentColor"
+                                            d="M1.946 9.315c-.522-.174-.527-.455.01-.634l19.087-6.362c.529-.176.832.12.684.638l-5.454 19.086c-.15.529-.455.547-.679.045L12 14l6-8-8 6-8.054-2.685z">
+                                        </path>
+                                    </svg>
+                                </div>
+                            </div>
+                            <span>Send</span>
+                        </button>
+                    </form>
                 </div>
             </div>
-        </section>
-    </main>
-    <!-- Footer-->
-    <footer class="footer text-center">
-        <div class="container">
-            <div class="row">
-                <!-- Footer CERTIFICATION-->
-                <div class="col-lg-4 mb-5 mb-lg-0">
-                    <h4 class="text-uppercase mb-4">CERTIFICATION</h4>
-                    <p class="lead mb-0">
-                        <a href="https://drive.google.com/file/d/1i-Vv6fzUOJD1wIUZZqyVkmmPmVWgyJqC/view"
-                            target="_blank">English Bolo Communication Course</a> <br>
-                        <a href="https://drive.google.com/file/d/127HPNW7EoNnJcgDMPqA8uj6E8UdKdni2/view"
-                            target="_blank">100 Days: Complete Python Bootcamp</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid-compact">
+                <!-- Certifications -->
+                <div class="footer-column">
+                    <h4 class="footer-section-title">Certifications</h4>
+                    <ul class="footer-links">
+                        <li class="footer-link">
+                            <a href="https://drive.google.com/file/d/1i-Vv6fzUOJD1wIUZZqyVkmmPmVWgyJqC/view"
+                                target="_blank">
+                                <i class="fas fa-certificate"></i> English Bolo Communication
+                            </a>
+                        </li>
+                        <li class="footer-link">
+                            <a href="https://drive.google.com/file/d/127HPNW7EoNnJcgDMPqA8uj6E8UdKdni2/view"
+                                target="_blank">
+                                <i class="fas fa-certificate"></i> 100 Days Python Bootcamp
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Social Media - Centered -->
+                <div class="footer-social-center">
+                    <div class="social-connect-main">
+                        <div class="social-connect-row">
+                            <a href="https://www.instagram.com/g4n3sh.exe/" target="_blank"
+                                class="social-card social-card-1" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/ganesh-arumugam-08b7572bb/" target="_blank"
+                                class="social-card social-card-2" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                        <div class="social-connect-row">
+                            <a href="https://github.com/SerpentheDeceiver" target="_blank"
+                                class="social-card social-card-3" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="mailto:ganesharumugam713@gmail.com" class="social-card social-card-4"
+                                aria-label="Email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- About -->
+                <div class="footer-column">
+                    <h4 class="footer-section-title">Student at PTU</h4>
+                    <p class="footer-section-content">
+                        Focused on Python, AI, and Machine Learning. Building the future with intelligent systems.
                     </p>
                 </div>
-                <!-- Footer Social Icons-->
-                <div class="col-lg-4 mb-5 mb-lg-0">
-                    <h4 class="text-uppercase mb-4">Around the Web</h4>
-                    <a class="btn btn-outline-light btn-social mx-1" href="mailto:ganesharumugam713@gmail.com"><i
-                            class="fa-solid fa-envelope" target="_blank"></i></a>
-                    <a class="btn btn-outline-light btn-social mx-1"
-                        href="https://www.linkedin.com/in/ganesh-arumugam-08b7572bb/" target="_blank"><i
-                            class="fab fa-fw fa-linkedin-in"></i></a>
-                    <a class="btn btn-outline-light btn-social mx-1" href="https://www.instagram.com/g4n3sh.0xe/"
-                        target="_blank"><i class="fab fa-fw fa-instagram"></i></a>
-                    <a class="btn btn-outline-light btn-social mx-1" href="https://github.com/SerpentheDeceiver"
-                        target="_blank"><i class="fab fa-fw fa-github"></i></a>
-                </div>
-                <!-- Footer About Text-->
-                <div class="col-lg-4">
-                    <h4 class="text-uppercase mb-4">About My Studies</h4>
-                    <p class="lead mb-0">
-                        I’m a Computer Science student at
-                        <a href="https://ptuniv.edu.in/" target="_blank">PTU</a>
-                        , focused on Python, AI, and Machine Learning
-                    </p>
-                </div>
+            </div>
+
+            <div class="footer-copyright">
+                <p class="copyright-text">
+                    &copy; <span id="year"></span> <a href="#home">Ganesh Arumugam</a>. All rights reserved.
+                </p>
             </div>
         </div>
     </footer>
-    <!-- Copyright Section-->
-    <div class="copyright py-4 text-center text-white">
-        <div class="container"><small>Copyright &copy; GANESH | <span id="year"></span></small></div>
-    </div>
-    <!-- Portfolio Modals-->
-    <!-- Portfolio Modal 1-->
-    <div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" aria-labelledby="portfolioModal1"
-        aria-hidden="true">
-        <div class="modal-dialog modal-xl">
-            <div class="modal-content">
-                <div class="modal-header border-0"><button class="btn-close" type="button" data-bs-dismiss="modal"
-                        aria-label="Close"></button></div>
-                <div class="modal-body text-center pb-5">
-                    <div class="container">
-                        <div class="row justify-content-center">
-                            <div class="col-lg-8">
-                                <!-- Portfolio Modal - Title-->
-                                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">RawPol</h2>
-                                <!-- Icon Divider-->
-                                <div class="divider-custom">
-                                    <div class="divider-custom-line"></div>
-                                    <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                                    <div class="divider-custom-line"></div>
-                                </div>
-                                <!-- Portfolio Modal - Image-->
-                                <img class="img-fluid rounded mb-5" src="assets/images/portfolio/COMMUNISM.png"
-                                    alt="..." />
-                                <!-- Portfolio Modal - Text-->
-                                <p class="mb-4">
-                                <h3>📰 RawPol - Blogging Website <a href="https://github.com/SerpentheDeceiver/RawPol"
-                                        target="_blank"><i class="fab fa-fw fa-github"></i></a></h3>
-                                <!-- Visit Website Button -->
-                                <a class="btn btn-outline-dark" href="https://rawpol.onrender.com/" target="_blank">
-                                    <i class="fas fa-globe me-2"></i>
-                                    Visit Website
-                                </a>
-                                <p><strong>Tech Stack 👨🏻‍💻</strong> Flask | HTML/CSS | Bootstrap | SQLite |
-                                    SQLAlchemy | WTForms | Jinja2</p>
-                                <p>
-                                    <strong>RawPol</strong> (Raw Politics) is a personal blogging platform I built
-                                    to
-                                    dive deep into full-stack web development with Flask. It allows users to
-                                    register,
-                                    log in, write, edit, and delete their blog posts securely, with clean UI and
-                                    real-time email contact features.
-                                </p>
-                                <p><strong>Key Features:</strong><br>
-                                    User Authentication | Create/Edit/Delete Posts | Unique Post Slugs | Pagination
-                                    |
-                                    Contact Form with SMTP | Secure Password Hashing | Mobile-Responsive UI
-                                </p>
-                                <p><strong>Why I Built This:</strong><br>
-                                    I wanted to build something real, practical, and deployable to master backend
-                                    fundamentals, SQLAlchemy ORM, and integrating user auth flows with dynamic
-                                    routing
-                                    in Flask. This project boosted my confidence to build production-ready web apps
-                                    with
-                                    security and usability in mind.
-                                </p>
-                                </p>
-                                <button class="btn btn-primary" data-bs-dismiss="modal">
-                                    <i class="fas fa-xmark fa-fw"></i>
-                                    Close
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Portfolio Modal 2-->
-    <div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" aria-labelledby="portfolioModal2"
-        aria-hidden="true">
-        <div class="modal-dialog modal-xl">
-            <div class="modal-content">
-                <div class="modal-header border-0"><button class="btn-close" type="button" data-bs-dismiss="modal"
-                        aria-label="Close"></button></div>
-                <div class="modal-body text-center pb-5">
-                    <div class="container">
-                        <div class="row justify-content-center">
-                            <div class="col-lg-8">
-                                <!-- Portfolio Modal - Title-->
-                                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">CaffeeCtrl</h2>
-                                <!-- Icon Divider-->
-                                <div class="divider-custom">
-                                    <div class="divider-custom-line"></div>
-                                    <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                                    <div class="divider-custom-line"></div>
-                                </div>
-                                <!-- Portfolio Modal - Image-->
-                                <img class="img-fluid rounded mb-5" src="assets/images/portfolio/CAFECTRL.png"
-                                    alt="..." />
-                                <!-- Portfolio Modal - Text-->
-                                <p class="mb-4">
-                                <h3>☕ CaffeeCtrl - Café Listing App
-                                    <a href="https://github.com/SerpentheDeceiver/CaffeeCtrl" target="_blank">
-                                        <i class="fab fa-fw fa-github"></i>
-                                    </a>
-                                </h3>
 
-                                <p><strong>Tech Stack 👨🏻‍💻</strong> Flask | HTML/CSS | Bootstrap | SQLite |
-                                    SQLAlchemy | WTForms | Jinja2</p>
-                                <p>
-                                    <strong>CaffeeCtrl</strong> is a minimal café listing web app I built to
-                                    strengthen
-                                    my Flask and database skills. It allows users to view cafés with their
-                                    amenities,
-                                    prices, and map links, and provides forms to add or delete cafés in a clean,
-                                    responsive UI.
-                                </p>
-                                <p><strong>Key Features:</strong><br>
-                                    View Cafés | Add Cafés with Map URL & Facilities | Delete Cafés by ID & Name |
-                                    SQLite Integration | Responsive Bootstrap UI | Clean Design with Custom Fonts
-                                </p>
-                                <p><strong>Why I Built This:</strong><br>
-                                    I wanted to create a practical, real-world CRUD app to master SQLAlchemy ORM,
-                                    WTForms, and clean UI development with Flask. This project pushed me to handle
-                                    database operations efficiently and design user-friendly forms and layouts.
-                                </p>
-                                </p>
-                                <button class="btn btn-primary" data-bs-dismiss="modal">
-                                    <i class="fas fa-xmark fa-fw"></i>
-                                    Close
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Portfolio Modal 3-->
-    <div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" aria-labelledby="portfolioModal3"
-        aria-hidden="true">
-        <div class="modal-dialog modal-xl">
-            <div class="modal-content">
-                <div class="modal-header border-0"><button class="btn-close" type="button" data-bs-dismiss="modal"
-                        aria-label="Close"></button></div>
-                <div class="modal-body text-center pb-5">
-                    <div class="container">
-                        <div class="row justify-content-center">
-                            <div class="col-lg-8">
-                                <!-- Portfolio Modal - Title-->
-                                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Portfolio</h2>
-                                <!-- Icon Divider-->
-                                <div class="divider-custom">
-                                    <div class="divider-custom-line"></div>
-                                    <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                                    <div class="divider-custom-line"></div>
-                                </div>
-                                <!-- Portfolio Modal - Image-->
-                                <img class="img-fluid rounded mb-5" src="assets/images/portfolio/PORTFOLIO.png"
-                                    alt="..." />
-                                <!-- Portfolio Modal - Text-->
-                                <p class="mb-4">
-                                <h3>🌐💼 Personal Portfolio Website
-                                    <a href="https://github.com/SerpentheDeceiver/Portfolio" target="_blank">
-                                        <i class="fab fa-fw fa-github"></i>
-                                    </a>
-                                </h3>
-                                <a class="btn btn-outline-dark" href="#page-top"
-                                    onclick="$('#portfolioModal3').modal('hide');">
-                                    <i class="fas fa-globe me-2"></i>
-                                    Visit Website
-                                </a>
+    <!-- JavaScript -->
+    <script src="assets/js/neural_background.js"></script>
+    <script src="assets/js/coding_background.js"></script>
+    <script src="assets/js/navigation.js"></script>
+    <script src="assets/js/scroll_animations.js"></script>
 
-                                <p><strong>Tech Stack 👨🏻‍💻</strong> HTML | CSS | Bootstrap | JavaScript</p>
-
-                                <p>
-                                    <strong>🖥️</strong> This portfolio website is a personal project I built to
-                                    showcase my projects, skills, and certifications with a professional and minimal
-                                    design. It features responsive layouts, clean UI with consistent branding, and
-                                    structured sections for projects, skills, contact, and certifications. You’re
-                                    viewing it right now – built and designed from scratch.
-                                </p>
-
-                                <p><strong>Key Features:</strong><br>
-                                    Responsive Design | Projects Showcase | Skills & Tools Section | Contact Form |
-                                    Integrated Certifications | Clean and Professional UI | GitHub & Social Links
-                                    Integration
-                                </p>
-
-                                <p><strong>Why I Built This:</strong><br>
-                                    I created this portfolio to serve as a central hub for my academic, personal,
-                                    and
-                                    freelance projects. It reflects my design thinking, frontend skills, and
-                                    attention
-                                    to detail while presenting my work confidently to recruiters and collaborators.
-                                </p>
-                                </p>
-                                <button class="btn btn-primary" data-bs-dismiss="modal">
-                                    <i class="fas fa-xmark fa-fw"></i>
-                                    Close
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Portfolio Modal 4-->
-    <div class="portfolio-modal modal fade" id="portfolioModal4" tabindex="-1" aria-labelledby="portfolioModal4"
-        aria-hidden="true">
-        <div class="modal-dialog modal-xl">
-            <div class="modal-content">
-                <div class="modal-header border-0"><button class="btn-close" type="button" data-bs-dismiss="modal"
-                        aria-label="Close"></button></div>
-                <div class="modal-body text-center pb-5">
-                    <div class="container">
-                        <div class="row justify-content-center">
-                            <div class="col-lg-8">
-                                <!-- Portfolio Modal - Title-->
-                                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">MailSwift</h2>
-                                <!-- Icon Divider-->
-                                <div class="divider-custom">
-                                    <div class="divider-custom-line"></div>
-                                    <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                                    <div class="divider-custom-line"></div>
-                                </div>
-                                <!-- Portfolio Modal - Image-->
-                                <img class="img-fluid rounded mb-5" src="assets/images/portfolio/MAILSWIFT.png"
-                                    alt="..." />
-                                <!-- Portfolio Modal - Text-->
-                                <p class="mb-4">
-                                <h3>📧✨ MailSwift - Email Automation Script
-                                    <a href="https://github.com/SerpentheDeceiver/MailSwift" target="_blank">
-                                        <i class="fab fa-fw fa-github"></i>
-                                    </a>
-                                </h3>
-
-                                <p><strong>Tech Stack 👨🏻‍💻</strong> Python | smtplib | python-dotenv | email.mime
-                                    |
-                                    SSL/TLS</p>
-
-                                <p>
-                                    <strong>MailSwift</strong> is a simple yet powerful Python script to automate
-                                    sending HTML emails using Gmail SMTP. It uses environment variables for secure
-                                    credential management and has a modular, class-based structure for easy
-                                    integration
-                                    into any project.
-                                </p>
-
-                                <p><strong>Key Features:</strong><br>
-                                    Send Automated Emails | HTML Email Body Formatting | Uses Environment Variables
-                                    |
-                                    Secure SSL/TLS Connection | Clean, Modular Structure
-                                </p>
-
-                                <p><strong>Why I Built This:</strong><br>
-                                    I built MailSwift to automate repetitive email tasks and integrate professional
-                                    mailing features in my backend projects. This boosted my skills in SMTP
-                                    protocols,
-                                    MIME formatting, and writing production-ready, secure Python scripts.
-                                </p>
-                                </p>
-                                <button class="btn btn-primary" data-bs-dismiss="modal">
-                                    <i class="fas fa-xmark fa-fw"></i>
-                                    Close
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Portfolio Modal 5-->
-    <div class="portfolio-modal modal fade" id="portfolioModal5" tabindex="-1" aria-labelledby="portfolioModal5"
-        aria-hidden="true">
-        <div class="modal-dialog modal-xl">
-            <div class="modal-content">
-                <div class="modal-header border-0"><button class="btn-close" type="button" data-bs-dismiss="modal"
-                        aria-label="Close"></button></div>
-                <div class="modal-body text-center pb-5">
-                    <div class="container">
-                        <div class="row justify-content-center">
-                            <div class="col-lg-8">
-                                <!-- Portfolio Modal - Title-->
-                                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Voltmart</h2>
-                                <!-- Icon Divider-->
-                                <div class="divider-custom">
-                                    <div class="divider-custom-line"></div>
-                                    <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                                    <div class="divider-custom-line"></div>
-                                </div>
-                                <!-- Portfolio Modal - Image-->
-                                <img class="img-fluid rounded mb-5" src="assets/images/portfolio/VOLTMART.png"
-                                    alt="..." />
-                                <!-- Portfolio Modal - Text-->
-
-                                <p class="mb-4">
-                                <h3>⚡🛒 VoltMart - E-commerce DBMS Project</h3>
-
-                                <p><strong>Tech Stack 👨🏻‍💻</strong> MariaDB | SQL | DBMS Concepts | ER Modelling
-                                    |
-                                    Normalization</p>
-
-                                <p>
-                                    <strong>VoltMart</strong> is a database management system project designed for
-                                    an
-                                    online e-commerce platform selling electronics and gadgets. It handles products
-                                    like
-                                    mobile phones, laptops, smartwatches, and accessories with efficient relational
-                                    database design to ensure data integrity, security, and scalability for
-                                    real-world
-                                    operations.
-                                </p>
-
-                                <p><strong>Key Features:</strong><br>
-                                    Normalized Database Design | Built with MariaDB | Customer and Admin Roles |
-                                    Product
-                                    and Inventory Management | Order Processing | Transaction Handling | Relational
-                                    Integrity with Foreign Keys | Secure User Data Management | Optimized SQL
-                                    Queries
-                                    for Performance
-                                </p>
-
-                                <p><strong>Why I Built This:</strong><br>
-                                    This project allowed me to apply database normalization, relational schema
-                                    design,
-                                    and SQL query optimization to create a scalable and secure e-commerce database.
-                                    VoltMart strengthened my practical understanding of DBMS principles while
-                                    simulating
-                                    real-world online retail operations.
-                                </p>
-
-                                <div class="text-center mt-4">
-                                    <a class="btn btn-outline-dark"
-                                        href="https://drive.google.com/file/d/10lwrEWpVX251tvqVrw6JnQnhJT6-PIPV/view?usp=sharing"
-                                        target="_blank">
-                                        <i class="fas fa-download me-2"></i>
-                                        Documentation
-                                    </a>
-                                </div>
-                                </p>
-
-                                <button class="btn btn-primary" data-bs-dismiss="modal">
-                                    <i class="fas fa-xmark fa-fw"></i>
-                                    Close
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Portfolio Modal 6-->
-    <div class="portfolio-modal modal fade" id="portfolioModal6" tabindex="-1" aria-labelledby="portfolioModal6"
-        aria-hidden="true">
-        <div class="modal-dialog modal-xl">
-            <div class="modal-content">
-                <div class="modal-header border-0"><button class="btn-close" type="button" data-bs-dismiss="modal"
-                        aria-label="Close"></button></div>
-                <div class="modal-body text-center pb-5">
-                    <div class="container">
-                        <div class="row justify-content-center">
-                            <div class="col-lg-8">
-                                <!-- Portfolio Modal - Title-->
-                                <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">PlateVision
-                                </h2>
-                                <!-- Icon Divider-->
-                                <div class="divider-custom">
-                                    <div class="divider-custom-line"></div>
-                                    <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-                                    <div class="divider-custom-line"></div>
-                                </div>
-                                <!-- Portfolio Modal - Image-->
-                                <img class="img-fluid rounded mb-5" src="assets/img/portfolio/PLATEVISION.png"
-                                    alt="..." />
-                                <!-- Portfolio Modal - Text-->
-                                <p class="mb-4">
-                                <h3>🚗🔍 PlateVision (In Progress) 📹</h3>
-
-                                <p><strong>Tech Stack 👨🏻‍💻</strong> Python | PyTorch | OpenCV | Computer Vision
-                                </p>
-
-                                <p>
-                                    <strong>Number Plate Detection</strong> is an ongoing computer vision project
-                                    where
-                                    I am developing a real-time number plate detection system using PyTorch and
-                                    OpenCV.
-                                    The goal is to enable efficient vehicle tracking for smart traffic systems and
-                                    automated security management.
-                                </p>
-
-                                <p><strong>Key Features (Planned):</strong><br>
-                                    Real-time Detection | License Plate Recognition | PyTorch Deep Learning Models |
-                                    OpenCV Integration | Smart Vehicle Tracking
-                                </p>
-
-                                <p><strong>Status:</strong><br>
-                                    🚧 Currently in progress. I am working on model training, dataset preparation,
-                                    and
-                                    live camera feed integration to achieve accurate detection results.
-                                </p>
-                                </p>
-
-
-                                <button class="btn btn-primary" data-bs-dismiss="modal">
-                                    <i class="fas fa-xmark fa-fw"></i>
-                                    Close
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- jQuery CDN -->
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <!-- Bootstrap core JS-->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
-        crossorigin="anonymous"></script>
-    <!-- Core theme JS-->
-    <script src="assets/js/scripts.js"></script>
-    <!-- Reset Contact Form scripts -->
     <script>
-        function resetForm() {
-            setTimeout(() => {
-                document.getElementById("contactForm").reset();
-            }, 100); // slight delay to let formspree process
-        }
-        document.getElementById("year").textContent = new Date().getFullYear();
+        // Update copyright year
+        document.getElementById('year').textContent = new Date().getFullYear();
     </script>
 </body>
 

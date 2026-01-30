@@ -1,0 +1,156 @@
+/**
+ * About Section Styles
+ * Centered layout with coding background animation
+ */
+
+/* ============================================
+   ABOUT CONTAINER
+   ============================================ */
+
+.about-section {
+    position: relative;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: linear-gradient(135deg, #0F1419 0%, #1A1D2E 100%);
+    padding: var(--space-20) 0;
+}
+
+/* Coding Background Canvas */
+.about-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    opacity: 0.3;
+}
+
+/* ============================================
+   ABOUT CONTENT
+   ============================================ */
+
+.about-content {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
+}
+
+.about-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-2xl);
+    padding: var(--space-12);
+    max-width: 700px;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    transition: all var(--duration-normal) var(--ease-out);
+}
+
+.about-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 30px 80px rgba(0, 102, 255, 0.2);
+    border-color: rgba(0, 163, 255, 0.3);
+}
+
+/* About Icon */
+.about-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto var(--space-6);
+    background: var(--gradient-blue);
+    border-radius: var(--radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    color: var(--color-white);
+    box-shadow: 0 10px 30px rgba(0, 102, 255, 0.4);
+    animation: float-subtle 4s ease-in-out infinite;
+}
+
+/* About Title */
+.about-title {
+    font-size: var(--text-4xl);
+    font-weight: var(--font-extrabold);
+    color: var(--color-white);
+    margin-bottom: var(--space-6);
+    background: linear-gradient(135deg, #FFFFFF 0%, #00A3FF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* About Text */
+.about-text {
+    margin-bottom: var(--space-8);
+}
+
+.about-intro {
+    font-size: var(--text-xl);
+    line-height: var(--leading-relaxed);
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: var(--space-4);
+}
+
+.about-intro strong {
+    color: var(--color-white);
+    font-weight: var(--font-bold);
+}
+
+.about-description {
+    font-size: var(--text-base);
+    line-height: var(--leading-relaxed);
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Resume Button */
+.btn-resume {
+    min-width: 200px;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    .about-section {
+        min-height: auto;
+        padding: var(--space-16) 0;
+    }
+
+    .about-card {
+        padding: var(--space-8);
+    }
+
+    .about-title {
+        font-size: var(--text-3xl);
+    }
+
+    .about-intro {
+        font-size: var(--text-lg);
+    }
+
+    .about-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-card {
+        padding: var(--space-6);
+    }
+
+    .about-title {
+        font-size: var(--text-2xl);
+    }
+}
